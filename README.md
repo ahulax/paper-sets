@@ -1,6 +1,6 @@
 # Paper Sets
 
-Write test questions in a note. You get a Word paper for students and an answer key for you. With a license, you also get shuffled versions A to F. Each version has its own key. You get a one-page marking grid too.
+Write exam, test or quiz questions in a note. You get a printable Word (.docx) paper or worksheet for students and an answer key for you. With a license, you also get shuffled versions A to F. Each version has its own key. You get a one-page marking grid too.
 
 ![A test note](docs/1-note.png)
 
