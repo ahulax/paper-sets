@@ -4,6 +4,14 @@ Write test questions in a note. You get a Word paper for students and an answer 
 
 ![A test note](docs/1-note.png)
 
+## Install
+
+1. Open **Settings → Community plugins → Browse**.
+2. Search for **Paper Sets**.
+3. Select **Install**, then **Enable**.
+
+Directory page: https://community.obsidian.md/plugins/paper-sets
+
 ## How to use it
 
 1. Open the command palette and run **Create sample test note**. The new note shows every part of the format.
