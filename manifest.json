@@ -1,7 +1,7 @@
 {
 	"id": "paper-sets",
 	"name": "Paper Sets",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"minAppVersion": "1.8.7",
 	"description": "Turn test questions in a note into Word papers with matching answer keys, and make shuffled versions A to F.",
 	"author": "ahulax",

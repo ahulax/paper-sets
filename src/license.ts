@@ -1,6 +1,6 @@
 /** Replaced with the real values before the first release. */
 export const GUMROAD_PRODUCT_ID = 'JBlBbEKzdksD-vZBBuM1YA==';
-export const BUY_URL = 'https://dcharpax.gumroad.com/l/szifr';
+export const BUY_URL = 'https://gumroad.com/l/szifr';
 export const PRICE = '12 USD';
 
 const VERIFY_URL = 'https://api.gumroad.com/v2/licenses/verify';
@@ -54,6 +54,8 @@ export async function verifyLicense(typed: string, send: SendRequest): Promise<L
 		data = null;
 	}
 	if (response.status >= 500 || response.status === 429 || !data) return { unlocked: false, message: TRY_LATER };
+	if (data.success !== true && typeof data.message === 'string' && /disabled/i.test(data.message))
+		return { unlocked: false, message: 'This license key has been turned off.' };
 	if (data.success !== true) return { unlocked: false, message: WRONG_KEY };
 	const purchase = record(data.purchase);
 	if (!purchase) return { unlocked: false, message: TRY_LATER };
