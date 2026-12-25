@@ -1,0 +1,33 @@
+{
+	"name": "paper-sets",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Turn test questions in a note into Word papers with matching answer keys.",
+	"main": "main.js",
+	"type": "module",
+	"license": "MIT",
+	"scripts": {
+		"dev": "node scripts/build.mjs --watch",
+		"build": "node scripts/build.mjs",
+		"typecheck": "tsc --noEmit",
+		"lint": "eslint . --max-warnings 0",
+		"test": "node scripts/test.mjs",
+		"check": "npm run lint && npm run typecheck && npm test && npm run build"
+	},
+	"dependencies": {
+		"docx": "9.21.0"
+	},
+	"devDependencies": {
+		"@types/node": "22.19.1",
+		"@xmldom/xmldom": "0.9.12",
+		"esbuild": "0.28.2",
+		"eslint": "9.39.4",
+		"eslint-plugin-obsidianmd": "0.6.0",
+		"fflate": "0.8.4",
+		"globals": "17.6.0",
+		"jiti": "2.6.1",
+		"obsidian": "1.16.0",
+		"typescript": "5.9.3",
+		"typescript-eslint": "8.77.0"
+	}
+}

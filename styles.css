@@ -1,0 +1,67 @@
+.paper-sets-modal .paper-sets-summary {
+	margin-top: 0;
+	color: var(--text-muted);
+}
+
+.paper-sets-modal .paper-sets-problems {
+	margin-bottom: var(--size-4-3);
+	padding: var(--size-4-2) var(--size-4-3);
+	border-inline-start: 3px solid var(--color-yellow);
+	border-radius: var(--radius-s);
+	background-color: var(--background-secondary);
+}
+
+.paper-sets-modal .paper-sets-error {
+	border-inline-start-color: var(--color-red);
+}
+
+.paper-sets-modal ul {
+	margin: var(--size-4-1) 0 0;
+	padding-inline-start: var(--size-4-4);
+}
+
+.paper-sets-modal .paper-sets-files {
+	margin-bottom: var(--size-4-3);
+}
+
+.paper-sets-modal .paper-sets-line {
+	display: inline;
+	height: auto;
+	padding: 0;
+	border: none;
+	background: none;
+	box-shadow: none;
+	color: var(--link-color);
+	font-size: inherit;
+	text-decoration: underline;
+	cursor: pointer;
+}
+
+.paper-sets-modal .paper-sets-code {
+	width: 9em;
+	font-family: var(--font-monospace);
+}
+
+.paper-sets-modal .paper-sets-note {
+	color: var(--text-warning);
+	font-size: var(--font-ui-small);
+}
+
+.paper-sets-modal .paper-sets-orders th {
+	padding-inline-end: var(--size-4-4);
+	text-align: start;
+	white-space: nowrap;
+}
+
+.paper-sets-modal .paper-sets-kept {
+	margin: var(--size-4-3) 0;
+}
+
+.paper-sets-modal .paper-sets-status .setting-item-description {
+	user-select: text;
+	overflow-wrap: anywhere;
+}
+
+.paper-sets-modal .paper-sets-failed {
+	color: var(--text-error);
+}
